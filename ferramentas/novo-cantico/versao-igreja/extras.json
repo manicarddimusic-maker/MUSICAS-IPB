@@ -5,6 +5,18 @@
   "arquivo": "/tmp/nc/extras/p009_igreja.png",
   "pg_cifras": 173,
   "rotulo": "versão da igreja",
-  "chave": "/midias/nc/nc-009-igreja.png"
+  "chave": "/midias/nc/nc-009-igreja.png",
+  "trocas": [
+   {
+    "i": 16,
+    "de": "Fm7",
+    "para": "Ab/F"
+   },
+   {
+    "i": 36,
+    "de": "Bb7",
+    "para": "B°"
+   }
+  ]
  }
 ]

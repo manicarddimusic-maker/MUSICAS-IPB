@@ -66,6 +66,12 @@ for F in FOL:
     if tom: d['k']=tom
     if duv: d['q']=1; rel['duvidosas']+=1
     folhas['/midias/nc/'+F['nome']]=d; rel['com']+=1; rel['cifras']+=sum(1 for c in cs if c[4]!='?'); rel['ileg']+=sum(1 for c in cs if c[4]=='?')
+# correções feitas à mão nas cifras das folhas extras (extras.json -> "trocas"): conferem o texto antes de trocar
+for _x in (json.load(open('/tmp/nc/extras/extras.json')) if os.path.exists('/tmp/nc/extras/extras.json') else []):
+    _f=folhas.get('/midias/nc/'+_x['nome'])
+    for _t in _x.get('trocas',[]):
+        assert _f and _f['c'][_t['i']][4]==_t['de'],(_x['nome'],_t)
+        _f['c'][_t['i']][4]=_t['para']
 json.dump(dict(v=1,folhas=folhas),open(R+'novocantico.json','w'),ensure_ascii=False,separators=(',',':'))
 print('aba: folhas',rel['folhas'],'com cifras',rel['com'],'duvidosas',rel['duvidosas'],'cifras',rel['cifras'],'ilegíveis',rel['ileg'],os.path.getsize(R+'novocantico.json')//1024,'KB')
 print('páginas sem leitura confiável:',len(set(rel['pag_sem'])))
