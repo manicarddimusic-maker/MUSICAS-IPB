@@ -2531,14 +2531,6 @@
    ]
   },
   {
-   "titulo": "I Crônicas 29:11-13",
-   "paginas": [
-    {
-     "img": "/midias/lavras2/louvor-118.jpg"
-    }
-   ]
-  },
-  {
    "titulo": "Um só rebanho (pasta de louvor)",
    "paginas": [
     {
@@ -3104,6 +3096,11 @@
    "paginas": [
     {
      "img": "/midias/lavras3/v012-1-1-cronicas-29-11-13.jpg"
+    },
+    {
+     "img": "/midias/lavras2/louvor-118.jpg",
+     "nome": "Pasta de Louvor 2025",
+     "tomProprio": true
     }
    ]
   },
