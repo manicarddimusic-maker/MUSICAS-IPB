@@ -229,7 +229,7 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
   const trechos = new Map<string, string>();
   const filtrados = termo
     ? itens.filter((i) => {
-        if (normalizar(i.titulo).includes(termo) || (i.outrosTitulos ?? []).some((t) => normalizar(t).includes(termo)) || String(i.num ?? '').includes(termo.replace(/^salmo\s*/, ''))) return true;
+        if (normalizar(i.titulo).includes(termo) || (i.outrosTitulos ?? []).some((t) => normalizar(t).includes(termo)) || String(i.num ?? '').includes(termo.replace(/^salmo\s*/, '')) || (/^\d+$/.test(termo) && i.num === parseInt(termo, 10))) return true;
         const t = buscaPorLetra ? letras?.[i.id] : undefined;
         if (!t) return false;
         const pos = t.idx.indexOf(' ' + frase);
