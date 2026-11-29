@@ -14828,32 +14828,12 @@
      ]
     },
     {
-     "id": "lavras-nosso-deus-e-soberano",
-     "titulo": "Nosso Deus é soberano",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-004.jpg",
-       "alt": "Nosso Deus é soberano — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-livre-acesso",
      "titulo": "Livre acesso",
      "paginas": [
       {
        "img": "/midias/lavras2/louvor-005.jpg",
        "alt": "Livre acesso — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-abundante-graca-pasta-de-louvor",
-     "titulo": "Abundante graça (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-006.jpg",
-       "alt": "Abundante graça (pasta de louvor) — página 1"
       }
      ]
     },
@@ -14906,20 +14886,6 @@
      ]
     },
     {
-     "id": "lavras-vinho-e-pao-pasta-de-louvor",
-     "titulo": "Vinho e Pão (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-012.jpg",
-       "alt": "Vinho e Pão (pasta de louvor) — página 1"
-      },
-      {
-       "img": "/midias/lavras2/louvor-013.jpg",
-       "alt": "Vinho e Pão (pasta de louvor) — página 2"
-      }
-     ]
-    },
-    {
      "id": "lavras-hino-67",
      "titulo": "Hino 67",
      "paginas": [
@@ -14950,96 +14916,12 @@
      ]
     },
     {
-     "id": "lavras-muitos-virao-te-louvar-pasta-de-louvor",
-     "titulo": "Muitos virão te louvar (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-017.jpg",
-       "alt": "Muitos virão te louvar (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-canto-de-vitoria",
-     "titulo": "Canto de vitória",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-018.jpg",
-       "alt": "Canto de vitória — página 1"
-      },
-      {
-       "img": "/midias/lavras2/louvor-019.jpg",
-       "alt": "Canto de vitória — página 2"
-      }
-     ]
-    },
-    {
      "id": "lavras-hino-03",
      "titulo": "Hino 03",
      "paginas": [
       {
        "img": "/midias/lavras2/louvor-020.jpg",
        "alt": "Hino 03 — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-santo-santo-santo-pasta-de-louvor",
-     "titulo": "Santo, Santo, Santo (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-021.jpg",
-       "alt": "Santo, Santo, Santo (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-grande-e-o-senhor-pasta-de-louvor",
-     "titulo": "Grande é o Senhor (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-022.jpg",
-       "alt": "Grande é o Senhor (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-nas-estrelas-pasta-de-louvor",
-     "titulo": "Nas Estrelas (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-023.jpg",
-       "alt": "Nas Estrelas (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-alto-preco-pasta-de-louvor",
-     "titulo": "Alto Preço (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-024.jpg",
-       "alt": "Alto Preço (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-amigo-de-deus-pasta-de-louvor",
-     "titulo": "Amigo de Deus (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-025.jpg",
-       "alt": "Amigo de Deus (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-salmo-96-pasta-de-louvor",
-     "titulo": "Salmo 96 (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-026.jpg",
-       "alt": "Salmo 96 (pasta de louvor) — página 1"
       }
      ]
     },
@@ -15068,26 +14950,6 @@
      ]
     },
     {
-     "id": "lavras-em-todo-tempo",
-     "titulo": "Em todo tempo",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-030.jpg",
-       "alt": "Em todo tempo — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-bem-supremo-pasta-de-louvor",
-     "titulo": "Bem Supremo (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-031.jpg",
-       "alt": "Bem Supremo (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-tu-es-santo",
      "titulo": "Tu és santo",
      "paginas": [
@@ -15108,16 +14970,6 @@
       {
        "img": "/midias/lavras2/louvor-034.jpg",
        "alt": "Bem mais que tudo — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-ajuntamento-pasta-de-louvor",
-     "titulo": "Ajuntamento (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-035.jpg",
-       "alt": "Ajuntamento (pasta de louvor) — página 1"
       }
      ]
     },
@@ -15152,32 +15004,12 @@
      ]
     },
     {
-     "id": "lavras-deus-somente-deus-pasta-de-louvor",
-     "titulo": "Deus somente Deus (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-039.jpg",
-       "alt": "Deus somente Deus (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-bencao-e-honra-2",
      "titulo": "Benção e Honra (2)",
      "paginas": [
       {
        "img": "/midias/lavras2/louvor-040.jpg",
        "alt": "Benção e Honra (2) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-hoje-e-tempo-de-louvar-a-deus",
-     "titulo": "Hoje é tempo de louvar a Deus",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-041.jpg",
-       "alt": "Hoje é tempo de louvar a Deus — página 1"
       }
      ]
     },
@@ -15212,46 +15044,6 @@
      ]
     },
     {
-     "id": "lavras-brilha-jesus",
-     "titulo": "Brilha Jesus",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-045.jpg",
-       "alt": "Brilha Jesus — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-como-agua-cristalina",
-     "titulo": "Como água cristalina",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-046.jpg",
-       "alt": "Como água cristalina — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-se-confessarmos",
-     "titulo": "Se confessarmos",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-047.jpg",
-       "alt": "Se confessarmos — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-em-espirito-em-verdade",
-     "titulo": "Em espírito, em verdade",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-048.jpg",
-       "alt": "Em espírito, em verdade — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-deus-supremo-es",
      "titulo": "Deus supremo és",
      "paginas": [
@@ -15272,16 +15064,6 @@
       {
        "img": "/midias/lavras2/louvor-051.jpg",
        "alt": "Poder pra salvar — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-jesus-a-rocha-eterna-pasta-de-louvor",
-     "titulo": "Jesus a rocha eterna (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-052.jpg",
-       "alt": "Jesus a rocha eterna (pasta de louvor) — página 1"
       }
      ]
     },
@@ -15310,26 +15092,6 @@
      ]
     },
     {
-     "id": "lavras-ame-ao-senhor-pasta-de-louvor",
-     "titulo": "Ame ao Senhor (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-056.jpg",
-       "alt": "Ame ao Senhor (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-jesus-cristo-mudou-meu-viver-pasta-de-louvor",
-     "titulo": "Jesus Cristo mudou meu viver (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-057.jpg",
-       "alt": "Jesus Cristo mudou meu viver (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-gloria-ao-rei",
      "titulo": "Glória ao Rei",
      "paginas": [
@@ -15340,20 +15102,6 @@
       {
        "img": "/midias/lavras2/louvor-059.jpg",
        "alt": "Glória ao Rei — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-bem-vindo-pasta-de-louvor",
-     "titulo": "Bem-vindo (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-060.jpg",
-       "alt": "Bem-vindo (pasta de louvor) — página 1"
-      },
-      {
-       "img": "/midias/lavras2/louvor-061.jpg",
-       "alt": "Bem-vindo (pasta de louvor) — página 2"
       }
      ]
     },
@@ -15372,16 +15120,6 @@
      ]
     },
     {
-     "id": "lavras-aquele-que-me-ama-pasta-de-louvor",
-     "titulo": "Aquele que me ama (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-064.jpg",
-       "alt": "Aquele que me ama (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-santo",
      "titulo": "Santo",
      "paginas": [
@@ -15392,100 +15130,6 @@
       {
        "img": "/midias/lavras2/louvor-066.jpg",
        "alt": "Santo — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-aclame-ao-senhor-pasta-de-louvor",
-     "titulo": "Aclame ao Senhor (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-067.jpg",
-       "alt": "Aclame ao Senhor (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-bem-supremo-pasta-de-louvor-2",
-     "titulo": "Bem Supremo (pasta de louvor) (2)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-068.jpg",
-       "alt": "Bem Supremo (pasta de louvor) (2) — página 1"
-      },
-      {
-       "img": "/midias/lavras2/louvor-069.jpg",
-       "alt": "Bem Supremo (pasta de louvor) (2) — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-em-nome-do-senhor-jesus-pasta-de-louvor",
-     "titulo": "Em nome do Senhor Jesus (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-070.jpg",
-       "alt": "Em nome do Senhor Jesus (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-espirito-enche-a-minha-vida",
-     "titulo": "Espírito enche a minha vida",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-071.jpg",
-       "alt": "Espírito enche a minha vida — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-esta-paz",
-     "titulo": "Esta paz",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-072.jpg",
-       "alt": "Esta paz — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-oferta-de-amor-pasta-de-louvor",
-     "titulo": "Oferta de amor (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-073.jpg",
-       "alt": "Oferta de amor (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-aleluia-salvacao-e-gloria-pasta-de-louvor",
-     "titulo": "Aleluia, salvação e glória (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-074.jpg",
-       "alt": "Aleluia, salvação e glória (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-aquele-que-foi-pasta-de-louvor",
-     "titulo": "Aquele que foi (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-075.jpg",
-       "alt": "Aquele que foi (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-ao-que-esta-assentado",
-     "titulo": "Ao que está assentado",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-076.jpg",
-       "alt": "Ao que está assentado — página 1"
       }
      ]
     },
@@ -15520,62 +15164,12 @@
      ]
     },
     {
-     "id": "lavras-deus-somente-deus-pasta-de-louvor-2",
-     "titulo": "Deus somente Deus (pasta de louvor) (2)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-079.jpg",
-       "alt": "Deus somente Deus (pasta de louvor) (2) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-por-isso-reina-pasta-de-louvor",
-     "titulo": "Por isso reina (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-080.jpg",
-       "alt": "Por isso reina (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-eu-te-louvarei",
-     "titulo": "Eu te louvarei",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-081.jpg",
-       "alt": "Eu te louvarei — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-quero-louvar-te",
      "titulo": "Quero louvar-te",
      "paginas": [
       {
        "img": "/midias/lavras2/louvor-082.jpg",
        "alt": "Quero louvar-te — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-tu-es-soberano-pasta-de-louvor",
-     "titulo": "Tu és soberano (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-083.jpg",
-       "alt": "Tu és soberano (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-rei-das-nacoes-pasta-de-louvor",
-     "titulo": "Rei das nações (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-084.jpg",
-       "alt": "Rei das nações (pasta de louvor) — página 1"
       }
      ]
     },
@@ -15614,16 +15208,6 @@
      ]
     },
     {
-     "id": "lavras-bom-estarmos-aqui-pasta-de-louvor",
-     "titulo": "Bom estarmos aqui (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-089.jpg",
-       "alt": "Bom estarmos aqui (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-diante-do-trono-de-deus-nos-ceus",
      "titulo": "Diante do trono de Deus nos céus",
      "paginas": [
@@ -15658,32 +15242,12 @@
      ]
     },
     {
-     "id": "lavras-seja-engrandecido-pasta-de-louvor",
-     "titulo": "Seja engrandecido (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-094.jpg",
-       "alt": "Seja engrandecido (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-comunhao-e-adoracao",
      "titulo": "Comunhão e adoração",
      "paginas": [
       {
        "img": "/midias/lavras2/louvor-095.jpg",
        "alt": "Comunhão e adoração — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-estrela-da-manha-pasta-de-louvor",
-     "titulo": "Estrela da manhã (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-096.jpg",
-       "alt": "Estrela da manhã (pasta de louvor) — página 1"
       }
      ]
     },
@@ -15704,16 +15268,6 @@
       {
        "img": "/midias/lavras2/louvor-098.jpg",
        "alt": "Vitória e domínio — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-ouve-se-o-jubilo",
-     "titulo": "Ouve-se o júbilo",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-099.jpg",
-       "alt": "Ouve-se o júbilo — página 1"
       }
      ]
     },
@@ -15758,32 +15312,12 @@
      ]
     },
     {
-     "id": "lavras-vem-derrama-paz",
-     "titulo": "Vem derrama paz",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-103.jpg",
-       "alt": "Vem derrama paz — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-agnus-dei",
      "titulo": "Agnus Dei",
      "paginas": [
       {
        "img": "/midias/lavras2/louvor-104.jpg",
        "alt": "Agnus Dei — página 1"
-      }
-     ]
-    },
-    {
-     "id": "lavras-consagracao",
-     "titulo": "Consagração",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-105.jpg",
-       "alt": "Consagração — página 1"
       }
      ]
     },
@@ -15798,20 +15332,6 @@
      ]
     },
     {
-     "id": "lavras-o-meu-louvor-pasta-de-louvor",
-     "titulo": "O meu louvor (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-107.jpg",
-       "alt": "O meu louvor (pasta de louvor) — página 1"
-      },
-      {
-       "img": "/midias/lavras2/louvor-108.jpg",
-       "alt": "O meu louvor (pasta de louvor) — página 2"
-      }
-     ]
-    },
-    {
      "id": "lavras-marcha-para-jesus",
      "titulo": "Marcha para Jesus",
      "paginas": [
@@ -15822,16 +15342,6 @@
       {
        "img": "/midias/lavras2/louvor-110.jpg",
        "alt": "Marcha para Jesus — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-os-que-confiam",
-     "titulo": "Os que confiam",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-111.jpg",
-       "alt": "Os que confiam — página 1"
       }
      ]
     },
@@ -15890,16 +15400,6 @@
      ]
     },
     {
-     "id": "lavras-um-so-rebanho-pasta-de-louvor",
-     "titulo": "Um só rebanho (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-119.jpg",
-       "alt": "Um só rebanho (pasta de louvor) — página 1"
-      }
-     ]
-    },
-    {
      "id": "lavras-sonda-me",
      "titulo": "Sonda-me",
      "paginas": [
@@ -15910,44 +15410,6 @@
       {
        "img": "/midias/lavras2/louvor-121.jpg",
        "alt": "Sonda-me — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-amigo-verdadeiro-pasta-de-louvor",
-     "titulo": "Amigo verdadeiro (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-122.jpg",
-       "alt": "Amigo verdadeiro (pasta de louvor) — página 1"
-      },
-      {
-       "img": "/midias/lavras2/louvor-123.jpg",
-       "alt": "Amigo verdadeiro (pasta de louvor) — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-barnabe-pasta-de-louvor",
-     "titulo": "Barnabé (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-124.jpg",
-       "alt": "Barnabé (pasta de louvor) — página 1"
-      },
-      {
-       "img": "/midias/lavras2/louvor-125.jpg",
-       "alt": "Barnabé (pasta de louvor) — página 2"
-      }
-     ]
-    },
-    {
-     "id": "lavras-gloria-pra-sempre-pasta-de-louvor",
-     "titulo": "Glória pra sempre (pasta de louvor)",
-     "paginas": [
-      {
-       "img": "/midias/lavras2/louvor-126.jpg",
-       "alt": "Glória pra sempre (pasta de louvor) — página 1"
       }
      ]
     },
@@ -16614,6 +16076,12 @@
       {
        "img": "/midias/lavras3/v053-1-1-joao-1-9.jpg",
        "alt": "1 João 1.9 — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-047.jpg",
+       "alt": "1 João 1.9 — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -16734,6 +16202,12 @@
       {
        "img": "/midias/lavras3/v117-1-abundante-graca.jpg",
        "alt": "Abundante Graça (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-006.jpg",
+       "alt": "Abundante Graça (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -16744,6 +16218,12 @@
       {
        "img": "/midias/lavras3/v118-1-aclame-ao-senhor.jpg",
        "alt": "Aclame ao Senhor (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-067.jpg",
+       "alt": "Aclame ao Senhor (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -16854,6 +16334,12 @@
       {
        "img": "/midias/lavras3/v007-1-agua-cristalina.jpg",
        "alt": "Água Cristalina — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-046.jpg",
+       "alt": "Água Cristalina — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -16894,6 +16380,12 @@
       {
        "img": "/midias/lavras3/v016-1-ajuntamento.jpg",
        "alt": "Ajuntamento (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-035.jpg",
+       "alt": "Ajuntamento (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -16994,6 +16486,12 @@
       {
        "img": "/midias/lavras3/v021-1-aleluia-salvacao-e-gloria.jpg",
        "alt": "Aleluia, Salvação e Glória (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-074.jpg",
+       "alt": "Aleluia, Salvação e Glória (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17024,6 +16522,12 @@
       {
        "img": "/midias/lavras3/v061-2-alto-preco.jpg",
        "alt": "Alto Preço (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-024.jpg",
+       "alt": "Alto Preço (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17064,6 +16568,12 @@
       {
        "img": "/midias/lavras3/v015-2-ame-ao-senhor.jpg",
        "alt": "Ame ao Senhor (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-056.jpg",
+       "alt": "Ame ao Senhor (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17084,6 +16594,12 @@
       {
        "img": "/midias/lavras3/v075-1-amigo-de-deus.jpg",
        "alt": "Amigo de Deus (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-025.jpg",
+       "alt": "Amigo de Deus (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17094,6 +16610,18 @@
       {
        "img": "/midias/lavras3/v073-2-amigo-verdadeiro.jpg",
        "alt": "Amigo Verdadeiro (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-122.jpg",
+       "alt": "Amigo Verdadeiro (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-123.jpg",
+       "alt": "Amigo Verdadeiro (cânticos antigos) — página 3 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17184,6 +16712,12 @@
       {
        "img": "/midias/lavras3/v009-1-ao-que-esta-sentado.jpg",
        "alt": "Ao que Está Sentado — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-076.jpg",
+       "alt": "Ao que Está Sentado — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17234,6 +16768,12 @@
       {
        "img": "/midias/lavras3/v090-1-aquele-que-foi.jpg",
        "alt": "Aquele que Foi (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-075.jpg",
+       "alt": "Aquele que Foi (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17244,6 +16784,12 @@
       {
        "img": "/midias/lavras3/v004-2-aquele-que-me-ama.jpg",
        "alt": "Aquele que Me Ama (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-064.jpg",
+       "alt": "Aquele que Me Ama (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17284,6 +16830,12 @@
       {
        "img": "/midias/lavras3/v102-1-autoridade-e-poder.jpg",
        "alt": "Autoridade e Poder — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-111.jpg",
+       "alt": "Autoridade e Poder — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17294,6 +16846,18 @@
       {
        "img": "/midias/lavras3/v042-2-barnabe.jpg",
        "alt": "Barnabé (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-124.jpg",
+       "alt": "Barnabé (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-125.jpg",
+       "alt": "Barnabé (cânticos antigos) — página 3 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17364,6 +16928,24 @@
       {
        "img": "/midias/lavras3/v076-1-bem-supremo.jpg",
        "alt": "Bem Supremo (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-031.jpg",
+       "alt": "Bem Supremo (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-068.jpg",
+       "alt": "Bem Supremo (cânticos antigos) — página 3 (Pasta de Louvor 2025 (2))",
+       "nome": "Pasta de Louvor 2025 (2)",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-069.jpg",
+       "alt": "Bem Supremo (cânticos antigos) — página 4 (Pasta de Louvor 2025 (2))",
+       "nome": "Pasta de Louvor 2025 (2)",
+       "tomProprio": true
       }
      ]
     },
@@ -17374,6 +16956,18 @@
       {
        "img": "/midias/lavras3/v034-2-bem-vindo.jpg",
        "alt": "Bem-vindo (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-060.jpg",
+       "alt": "Bem-vindo (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-061.jpg",
+       "alt": "Bem-vindo (cânticos antigos) — página 3 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17404,6 +16998,12 @@
       {
        "img": "/midias/lavras3/v105-2-bom-estarmos-aqui.jpg",
        "alt": "Bom Estarmos Aqui (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-089.jpg",
+       "alt": "Bom Estarmos Aqui (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17414,6 +17014,12 @@
       {
        "img": "/midias/lavras3/v015-3-brilha-jesus-brilha.jpg",
        "alt": "Brilha Jesus Brilha — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-045.jpg",
+       "alt": "Brilha Jesus Brilha — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17594,6 +17200,18 @@
       {
        "img": "/midias/lavras3/v070-1-canto-de-vitoria-eu-tenho-em-mim.jpg",
        "alt": "Canto de Vitória (Eu tenho em mim) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-018.jpg",
+       "alt": "Canto de Vitória (Eu tenho em mim) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-019.jpg",
+       "alt": "Canto de Vitória (Eu tenho em mim) — página 3 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -17814,6 +17432,12 @@
       {
        "img": "/midias/lavras3/v090-3-consagracao-ao-rei-dos-reis-consagro.jpg",
        "alt": "Consagração (Ao Rei dos reis consagro) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-105.jpg",
+       "alt": "Consagração (Ao Rei dos reis consagro) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -18114,6 +17738,12 @@
       {
        "img": "/midias/lavras3/v018-1-deus-e-soberano.jpg",
        "alt": "Deus é Soberano — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-004.jpg",
+       "alt": "Deus é Soberano — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -18174,6 +17804,18 @@
       {
        "img": "/midias/lavras3/v016-3-deus-somente-deus.jpg",
        "alt": "Deus, Somente Deus (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-039.jpg",
+       "alt": "Deus, Somente Deus (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-079.jpg",
+       "alt": "Deus, Somente Deus (cânticos antigos) — página 3 (Pasta de Louvor 2025 (2))",
+       "nome": "Pasta de Louvor 2025 (2)",
+       "tomProprio": true
       }
      ]
     },
@@ -18394,6 +18036,12 @@
       {
        "img": "/midias/lavras3/v012-3-em-nome-do-senhor-jesus.jpg",
        "alt": "Em Nome do Senhor Jesus (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-070.jpg",
+       "alt": "Em Nome do Senhor Jesus (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -18514,6 +18162,12 @@
       {
        "img": "/midias/lavras3/v084-3-espirito-enche.jpg",
        "alt": "Espírito Enche — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-071.jpg",
+       "alt": "Espírito Enche — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -18594,6 +18248,12 @@
       {
        "img": "/midias/lavras3/v130-3-estrela-da-manha.jpg",
        "alt": "Estrela da Manhã (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-096.jpg",
+       "alt": "Estrela da Manhã (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -18694,6 +18354,12 @@
       {
        "img": "/midias/lavras3/v080-1-eu-te-louvarei-meu-bom-jesus.jpg",
        "alt": "Eu Te Louvarei, Meu Bom Jesus — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-081.jpg",
+       "alt": "Eu Te Louvarei, Meu Bom Jesus — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -18954,6 +18620,12 @@
       {
        "img": "/midias/lavras3/v085-2-leao-de-juda-prevaleceu.jpg",
        "alt": "Leão de Judá Prevaleceu — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-099.jpg",
+       "alt": "Leão de Judá Prevaleceu — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19094,6 +18766,12 @@
       {
        "img": "/midias/lavras3/v007-3-gloria-pra-sempre.jpg",
        "alt": "Glória pra Sempre (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-126.jpg",
+       "alt": "Glória pra Sempre (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19144,6 +18822,12 @@
       {
        "img": "/midias/lavras3/v078-3-grande-e-o-senhor.jpg",
        "alt": "Grande é o Senhor (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-022.jpg",
+       "alt": "Grande é o Senhor (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19344,6 +19028,12 @@
       {
        "img": "/midias/lavras3/v087-3-jesus-cristo-mudou-meu-viver.jpg",
        "alt": "Jesus Cristo Mudou Meu Viver (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-057.jpg",
+       "alt": "Jesus Cristo Mudou Meu Viver (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19414,6 +19104,12 @@
       {
        "img": "/midias/lavras3/v073-3-jesus-a-rocha-eterna.jpg",
        "alt": "Jesus, a Rocha Eterna (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-052.jpg",
+       "alt": "Jesus, a Rocha Eterna (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19674,6 +19370,12 @@
       {
        "img": "/midias/lavras3/v084-4-meu-prazer.jpg",
        "alt": "Meu Prazer — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-048.jpg",
+       "alt": "Meu Prazer — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19764,6 +19466,12 @@
       {
        "img": "/midias/lavras3/v041-4-muitos-virao-te-louvar.jpg",
        "alt": "Muitos Virão Te Louvar (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-017.jpg",
+       "alt": "Muitos Virão Te Louvar (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19824,6 +19532,12 @@
       {
        "img": "/midias/lavras3/v138-2-nao-olho-as-circunstancias.jpg",
        "alt": "Não Olho as Circunstâncias — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-072.jpg",
+       "alt": "Não Olho as Circunstâncias — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -19854,6 +19568,12 @@
       {
        "img": "/midias/lavras3/v026-3-nas-estrelas.jpg",
        "alt": "Nas Estrelas (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-023.jpg",
+       "alt": "Nas Estrelas (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -20114,6 +19834,18 @@
       {
        "img": "/midias/lavras3/v012-4-o-meu-louvor.jpg",
        "alt": "O Meu Louvor (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-107.jpg",
+       "alt": "O Meu Louvor (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-108.jpg",
+       "alt": "O Meu Louvor (cânticos antigos) — página 3 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -20274,6 +20006,12 @@
       {
        "img": "/midias/lavras3/v085-5-oferta-de-amor.jpg",
        "alt": "Oferta de Amor (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-073.jpg",
+       "alt": "Oferta de Amor (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -20544,6 +20282,12 @@
       {
        "img": "/midias/lavras3/v040-2-por-isso-reina.jpg",
        "alt": "Por Isso Reina (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-080.jpg",
+       "alt": "Por Isso Reina (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -20884,6 +20628,12 @@
       {
        "img": "/midias/lavras3/v014-2-rei-das-nacoes.jpg",
        "alt": "Rei das Nações (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-084.jpg",
+       "alt": "Rei das Nações (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -21094,6 +20844,12 @@
       {
        "img": "/midias/lavras3/v014-3-salmo-34.jpg",
        "alt": "Salmo 34 — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-030.jpg",
+       "alt": "Salmo 34 — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -21154,6 +20910,12 @@
       {
        "img": "/midias/lavras3/v011-1-salmo-96.jpg",
        "alt": "Salmo 96 (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-026.jpg",
+       "alt": "Salmo 96 (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -21344,6 +21106,12 @@
       {
        "img": "/midias/lavras3/v018-4-santo-santo-santo-adhemar-de-campos.jpg",
        "alt": "Santo, Santo, Santo (Adhemar de Campos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-021.jpg",
+       "alt": "Santo, Santo, Santo (Adhemar de Campos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -21374,6 +21142,12 @@
       {
        "img": "/midias/lavras3/v036-4-seja-engrandecido.jpg",
        "alt": "Seja Engrandecido (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-094.jpg",
+       "alt": "Seja Engrandecido (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -21824,6 +21598,12 @@
       {
        "img": "/midias/lavras3/v084-5-tu-es-soberano.jpg",
        "alt": "Tu És Soberano (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-083.jpg",
+       "alt": "Tu És Soberano (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -21964,6 +21744,12 @@
       {
        "img": "/midias/lavras3/v028-3-um-so-rebanho.jpg",
        "alt": "Um Só Rebanho (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-119.jpg",
+       "alt": "Um Só Rebanho (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -22014,6 +21800,12 @@
       {
        "img": "/midias/lavras3/v138-4-vem-louvar.jpg",
        "alt": "Vem Louvar — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-041.jpg",
+       "alt": "Vem Louvar — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -22034,6 +21826,12 @@
       {
        "img": "/midias/lavras3/v046-3-vem-derrama-a-paz.jpg",
        "alt": "Vem, Derrama a Paz — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-103.jpg",
+       "alt": "Vem, Derrama a Paz — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     },
@@ -22234,6 +22032,18 @@
       {
        "img": "/midias/lavras3/v047-4-vinho-e-pao.jpg",
        "alt": "Vinho e Pão (cânticos antigos) — página 1"
+      },
+      {
+       "img": "/midias/lavras2/louvor-012.jpg",
+       "alt": "Vinho e Pão (cânticos antigos) — página 2 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/louvor-013.jpg",
+       "alt": "Vinho e Pão (cânticos antigos) — página 3 (Pasta de Louvor 2025)",
+       "nome": "Pasta de Louvor 2025",
+       "tomProprio": true
       }
      ]
     }
