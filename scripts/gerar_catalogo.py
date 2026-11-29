@@ -84,6 +84,8 @@ def montar_item(secao: str, dado: dict) -> dict:
             }
         )
 
+    if dado.get("idFixo"):
+        ident = dado["idFixo"]
     item = {"id": ident, "titulo": titulo, "paginas": paginas}
     if num is not None:
         item["num"] = int(num)

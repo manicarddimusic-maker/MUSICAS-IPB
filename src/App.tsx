@@ -3,6 +3,7 @@ import { Link, Route, Routes, useLocation, useNavigate, useParams } from 'react-
 import { ArquivoPdf, Catalogo, Secao, carregarCatalogo, livrosDaPalavra, normalizar, ordenarItens, rotaLista, rotuloItem } from './catalogo';
 import { baixarBlob, gerarPdfSecao, nomeArquivoPdf } from './exportarPdf';
 import { caminho } from './ambiente';
+import { useLetras } from './letras';
 import Leitor from './Leitor';
 import Inicio, { CAPAS } from './Inicio';
 import Rascunhos from './Rascunhos';
@@ -221,11 +222,27 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
 
   const itens = livro ? ordenarItens({ ...secao, itens: livro.itens }) : ordenarItens(secao);
   const termo = normalizar(busca);
+  const frase = termo.replace(/[^0-9a-z]+/g, ' ').trim();
+  // busca por trecho da letra: só com 2 ou mais palavras, na sequência certa
+  const buscaPorLetra = secao.ordem !== 'numero' && frase.split(' ').length >= 2 && frase.length >= 7;
+  const letras = useLetras(buscaPorLetra);
+  const trechos = new Map<string, string>();
   const filtrados = termo
-    ? itens.filter(
-        (i) => normalizar(i.titulo).includes(termo) || (i.outrosTitulos ?? []).some((t) => normalizar(t).includes(termo)) || String(i.num ?? '').includes(termo.replace(/^salmo\s*/, '')),
-      )
+    ? itens.filter((i) => {
+        if (normalizar(i.titulo).includes(termo) || (i.outrosTitulos ?? []).some((t) => normalizar(t).includes(termo)) || String(i.num ?? '').includes(termo.replace(/^salmo\s*/, ''))) return true;
+        const t = buscaPorLetra ? letras?.[i.id] : undefined;
+        if (!t) return false;
+        const pos = t.idx.indexOf(' ' + frase);
+        if (pos < 0) return false;
+        const ini = Math.max(0, pos + 1 - 25);
+        trechos.set(i.id, t.orig.slice(ini, pos + 1 + frase.length + 35).trim());
+        return true;
+      })
     : itens;
+  if (termo) {
+    // quem bate pelo título vem primeiro; quem bate só pela letra vem depois
+    filtrados.sort((a, b) => Number(trechos.has(a.id)) - Number(trechos.has(b.id)));
+  }
 
   function irParaNumero(valor: string) {
     const n = parseInt(valor.replace(/\D/g, ''), 10);
@@ -317,7 +334,7 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
         ) : (
           <input
             type="search"
-            placeholder="Buscar pelo nome…"
+            placeholder="Buscar pelo nome ou por um trecho da letra…"
             value={busca}
             onChange={(e) => setBusca(e.target.value)}
             aria-label="Buscar"
@@ -359,7 +376,8 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
                 <span className="titulo-item">
                   {item.titulo}
                   {item.versiculos && <small className="versos"> · vers. {item.versiculos}</small>}
-                  {termo && !normalizar(item.titulo).includes(termo) && item.outrosTitulos?.length ? (
+                  {trechos.has(item.id) && <small className="versos"> · letra: …{trechos.get(item.id)}…</small>}
+                  {termo && !trechos.has(item.id) && !normalizar(item.titulo).includes(termo) && item.outrosTitulos?.length ? (
                     <small className="versos"> · também: {item.outrosTitulos.find((t) => normalizar(t).includes(termo))}</small>
                   ) : null}
                 </span>

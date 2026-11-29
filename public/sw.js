@@ -1,6 +1,6 @@
 // Hinário da Igreja — funciona sem internet.
 // APP: arquivos do aplicativo (trocados a cada versão). MIDIAS: fotos das folhas (nunca apagadas numa atualização).
-const VERSAO = 'v67';
+const VERSAO = 'v68';
 const APP = 'hinario-app-' + VERSAO;
 const MIDIAS = 'hinario-midias';
 const ESPERA_REDE = 4000; // se a internet estiver lenta, usa o que já está salvo
@@ -9,7 +9,7 @@ self.addEventListener('install', (evento) => {
   evento.waitUntil(
     (async () => {
       const c = await caches.open(APP);
-      const base = ['/', '/index.html', '/manifest.webmanifest', '/data/catalogo.json', '/icons/icone-192.png', '/icons/icone-512.png'];
+      const base = ['/', '/index.html', '/manifest.webmanifest', '/data/catalogo.json', '/data/letras.json', '/icons/icone-192.png', '/icons/icone-512.png'];
       await Promise.all(base.map((u) => c.add(new Request(u, { cache: 'reload' })).catch(() => {})));
       try {
         const lista = await (await fetch('/precache.json', { cache: 'reload' })).json();
@@ -102,11 +102,11 @@ self.addEventListener('fetch', (evento) => {
   }
 
   // lista de músicas
-  if (url.pathname === '/data/catalogo.json') {
+  if (url.pathname === '/data/catalogo.json' || url.pathname === '/data/letras.json') {
     evento.respondWith(
       comEspera(
-        fetch(pedido).then((r) => guardar(APP, '/data/catalogo.json', r)),
-        () => caches.match('/data/catalogo.json'),
+        fetch(pedido).then((r) => guardar(APP, url.pathname, r)),
+        () => caches.match(url.pathname),
       ).catch(() => Response.error()),
     );
     return;

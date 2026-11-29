@@ -19404,21 +19404,21 @@
     },
     {
      "id": "lavras-meu-prazer",
-     "titulo": "Meu Prazer",
+     "titulo": "Em espírito, em verdade",
      "paginas": [
       {
        "img": "/midias/lavras3/v084-4-meu-prazer.jpg",
-       "alt": "Meu Prazer — página 1"
+       "alt": "Em espírito, em verdade — página 1"
       },
       {
        "img": "/midias/lavras2/louvor-048.jpg",
-       "alt": "Meu Prazer — página 2 (Pasta de Louvor 2025)",
+       "alt": "Em espírito, em verdade — página 2 (Pasta de Louvor 2025)",
        "nome": "Pasta de Louvor 2025",
        "tomProprio": true
       }
      ],
      "outrosTitulos": [
-      "Em espírito, em verdade"
+      "Meu Prazer"
      ]
     },
     {

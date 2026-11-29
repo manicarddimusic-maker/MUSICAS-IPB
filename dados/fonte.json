@@ -5358,7 +5358,7 @@
    ]
   },
   {
-   "titulo": "Meu Prazer",
+   "titulo": "Em espírito, em verdade",
    "paginas": [
     {
      "img": "/midias/lavras3/v084-4-meu-prazer.jpg"
@@ -5370,8 +5370,9 @@
     }
    ],
    "outrosTitulos": [
-    "Em espírito, em verdade"
-   ]
+    "Meu Prazer"
+   ],
+   "idFixo": "lavras-meu-prazer"
   },
   {
    "titulo": "Meu Refúgio",
