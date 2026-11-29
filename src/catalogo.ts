@@ -31,6 +31,7 @@ export type Item = {
   rotulo?: string;
   versiculos?: string;
   titulo: string;
+  outrosTitulos?: string[];
   livro?: string;
   tom?: string;
   obs?: string;

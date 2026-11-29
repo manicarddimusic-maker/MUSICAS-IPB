@@ -95,6 +95,8 @@ def montar_item(secao: str, dado: dict) -> dict:
         item["rotulo"] = dado["rotulo"]
     if dado.get("tom"):
         item["tom"] = dado["tom"]
+    if dado.get("outrosTitulos"):
+        item["outrosTitulos"] = dado["outrosTitulos"]
     if dado.get("obs"):
         item["obs"] = dado["obs"]
     return item

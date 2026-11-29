@@ -223,7 +223,7 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
   const termo = normalizar(busca);
   const filtrados = termo
     ? itens.filter(
-        (i) => normalizar(i.titulo).includes(termo) || String(i.num ?? '').includes(termo.replace(/^salmo\s*/, '')),
+        (i) => normalizar(i.titulo).includes(termo) || (i.outrosTitulos ?? []).some((t) => normalizar(t).includes(termo)) || String(i.num ?? '').includes(termo.replace(/^salmo\s*/, '')),
       )
     : itens;
 
@@ -359,6 +359,9 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
                 <span className="titulo-item">
                   {item.titulo}
                   {item.versiculos && <small className="versos"> · vers. {item.versiculos}</small>}
+                  {termo && !normalizar(item.titulo).includes(termo) && item.outrosTitulos?.length ? (
+                    <small className="versos"> · também: {item.outrosTitulos.find((t) => normalizar(t).includes(termo))}</small>
+                  ) : null}
                 </span>
                 {item.paginas.length > 1 && <span className="selo">{item.paginas.length} págs</span>}
               </Link>
