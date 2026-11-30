@@ -4,6 +4,7 @@ import { ArquivoPdf, Catalogo, Secao, carregarCatalogo, livrosDaPalavra, normali
 import { baixarBlob, gerarPdfSecao, nomeArquivoPdf } from './exportarPdf';
 import { caminho } from './ambiente';
 import { useLetras } from './letras';
+import { precarregar } from './precarregar';
 import Leitor from './Leitor';
 import Inicio, { CAPAS } from './Inicio';
 import Rascunhos from './Rascunhos';
@@ -367,6 +368,7 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
                 to={`/${secao.id}/${item.id}`}
                 className="linha"
                 data-item-id={item.id}
+                onPointerDown={() => precarregar(item.paginas[0]?.img)}
                 onClick={() => {
                   const k = chaveLista(local.pathname);
                   gravarJson(k, { ...(lerJson<object>(k) ?? {}), y: window.scrollY, id: item.id, vistoId: item.id, busca });

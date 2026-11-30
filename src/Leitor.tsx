@@ -1,3 +1,4 @@
+import { precarregar } from './precarregar';
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Item, Secao, chaveDaFolha, chaveTomDaFolha, rotaLista, rotuloCompleto } from './catalogo';
@@ -80,6 +81,8 @@ export default function Leitor({ secao, item, anterior, proximo }: Props) {
   const [rotacao, setRotacao] = useState(0);
   const [areaTam, setAreaTam] = useState({ w: 0, h: 0 });
   const [falhou, setFalhou] = useState(false);
+  const [folhaPronta, setFolhaPronta] = useState<string | null>(null);
+  const [enderecosRuins, setEnderecosRuins] = useState<string[]>([]);
   const [anotUrl, setAnotUrl] = useState<Record<string, string>>({});
   const [verOriginal, setVerOriginal] = useState(false);
   const [anotando, setAnotando] = useState<FolhaDef[] | null>(null);
@@ -156,7 +159,8 @@ export default function Leitor({ secao, item, anterior, proximo }: Props) {
     });
     return () => {
       vivo = false;
-      urls.forEach((u) => URL.revokeObjectURL(u));
+      // revoga só depois: a folha que está na tela ainda usa esse endereço até a nova ficar pronta
+      window.setTimeout(() => urls.forEach((u) => URL.revokeObjectURL(u)), 15000);
     };
   }, [item.id, versaoAnot, paginas]);
 
@@ -347,7 +351,9 @@ export default function Leitor({ secao, item, anterior, proximo }: Props) {
     })().catch(() => undefined);
     return () => {
       vivo = false;
-      if (url) URL.revokeObjectURL(url);
+      // não revoga na hora: a folha refeita continua na tela até a próxima ficar pronta (senão dava tela preta)
+      const u = url;
+      if (u) window.setTimeout(() => URL.revokeObjectURL(u), 15000);
     };
   }, [atual.img, anotTracos, semitons, temCifras, folhaCifras, transpor, verOriginal, versaoAnot]);
   const usaComposto = !!composto && composto.img === atual.img && composto.semitons === semitons && composto.versao === versaoAnot && !verOriginal;
@@ -403,19 +409,17 @@ export default function Leitor({ secao, item, anterior, proximo }: Props) {
     };
   }, []);
 
+  // se a folha nova demorar muito, some a antiga (para nunca ficar uma música errada na tela)
+  useEffect(() => {
+    if (!folhaPronta) return;
+    const t = window.setTimeout(() => setFolhaPronta(null), 900);
+    return () => window.clearTimeout(t);
+  }, [folhaPronta, atual.img]);
+
   // deixa as próximas folhas prontas para a virada de página ser instantânea
   useEffect(() => {
-    const prontas: HTMLImageElement[] = [];
     const alvos = [paginas[pagina + 1]?.img, paginas[pagina - 1]?.img, proximo?.paginas[0]?.img, anterior?.paginas[0]?.img];
-    for (const src of alvos) {
-      if (!src) continue;
-      const im = new Image();
-      im.src = src;
-      prontas.push(im);
-    }
-    return () => {
-      prontas.length = 0;
-    };
+    for (const src of alvos) precarregar(src);
   }, [pagina, item.id, paginas, proximo, anterior]);
 
   useEffect(() => {
@@ -600,6 +604,10 @@ export default function Leitor({ secao, item, anterior, proximo }: Props) {
     transform: `translate(-50%, -50%) translate(${desloc.x}px, ${desloc.y}px) scale(${zoom})${rotacao ? ` rotate(${rotacao}deg)` : ''}`,
   };
 
+  // se um endereço temporário (folha refeita / com anotações) falhar, volta para a folha original em vez de ficar em branco
+  const candidatas = [usaComposto ? composto!.url : undefined, !verOriginal ? anotUrl[atual.img] : undefined, atual.img];
+  const srcFolha = candidatas.find((u): u is string => !!u && !enderecosRuins.includes(u)) ?? atual.img;
+
   return (
     <div className="leitor">
       <header className={`barra barra-${secao.id}`}>
@@ -624,22 +632,30 @@ export default function Leitor({ secao, item, anterior, proximo }: Props) {
         onPointerUp={aoSoltar}
         onPointerCancel={aoSoltar}
       >
+        {/* a folha anterior fica por baixo até a nova carregar: nunca aparece a tela escura vazia */}
+        {folhaPronta && folhaPronta !== srcFolha && (
+          <img src={folhaPronta} alt="" aria-hidden="true" className="folha" draggable={false} style={{ ...estiloFolha, objectFit: 'contain', pointerEvents: 'none' }} />
+        )}
         <img
           key={atual.img}
-          src={usaComposto ? composto!.url : anotUrl[atual.img] && !verOriginal ? anotUrl[atual.img] : atual.img}
+          src={srcFolha}
           ref={imagem}
           alt={atual.alt}
           className="folha"
           draggable={false}
           onLoad={() => {
             setFalhou(false);
+            setFolhaPronta(srcFolha);
             // só na 1ª vez que a folha aparece: trocar a imagem por dentro (anotações, tom) não pode jogar o zoom para o topo
             if (imgMostrada.current !== atual.img) {
               imgMostrada.current = atual.img;
               irAoTopo();
             }
           }}
-          onError={() => setFalhou(true)}
+          onError={() => {
+            if (srcFolha.startsWith('blob:')) setEnderecosRuins((r) => [...r, srcFolha]);
+            else setFalhou(true);
+          }}
           style={{ ...estiloFolha, objectFit: 'contain', cursor: zoom > 1 ? 'grab' : 'pointer' }}
         />
         {semitons !== 0 && temCifras && folhaCifras && !falhou && !usaComposto && (
