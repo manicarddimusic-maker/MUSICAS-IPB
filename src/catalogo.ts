@@ -158,3 +158,59 @@ export function rotuloCompleto(secao: Secao, item: Item): string {
   const base = rotuloItem(secao, item);
   return item.versiculos ? `${base}:${item.versiculos}` : base;
 }
+
+function distancia(a: string, b: string): number {
+  if (a === b) return 0;
+  const m = a.length;
+  const n = b.length;
+  if (!m || !n) return Math.max(m, n);
+  let ant = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(ant[j] + 1, cur[j - 1] + 1, ant[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    ant = cur;
+  }
+  return ant[n];
+}
+
+/** Letras que soam parecido contam como iguais (ç=s, ph=f, y=i, w=v, k=c, z=s, h mudo...). */
+function sonoro(w: string): string {
+  return w
+    .replace(/ph/g, 'f')
+    .replace(/ç|ss/g, 's')
+    .replace(/[zx]/g, 's')
+    .replace(/[kq]/g, 'c')
+    .replace(/y/g, 'i')
+    .replace(/w/g, 'v')
+    .replace(/h/g, '')
+    .replace(/(.)\1+/g, '$1');
+}
+
+/**
+ * Procura "mais ou menos": cada palavra digitada precisa lembrar uma palavra do título
+ * (começo igual, letra trocada/faltando/sobrando, ou escrita que soa parecido).
+ */
+export function parecido(titulo: string, digitado: string): boolean {
+  const limpa = (t: string) =>
+    normalizar(t)
+      .replace(/[^0-9a-z]+/g, ' ')
+      .split(' ')
+      .filter(Boolean);
+  const ps = limpa(titulo);
+  const qs = limpa(digitado);
+  if (!ps.length || !qs.length) return false;
+  return qs.every((q) =>
+    ps.some((p) => {
+      if (p.startsWith(q) || p.includes(q)) return true;
+      if (q.length < 3) return false;
+      const lim = q.length >= 8 ? 2 : q.length >= 4 ? 1 : 0;
+      const pq = p.slice(0, q.length + 1);
+      if (lim && (distancia(p, q) <= lim || distancia(pq, q) <= lim)) return true;
+      const sp = sonoro(p);
+      const sq = sonoro(q);
+      return sp.startsWith(sq) || (lim > 0 && distancia(sp.slice(0, sq.length + 1), sq) <= Math.max(0, lim - 1));
+    }),
+  );
+}
