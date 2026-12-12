@@ -4,6 +4,7 @@ import { BrowserRouter, MemoryRouter } from 'react-router-dom';
 import { ARTEFATO } from './ambiente';
 import SincronizaHash, { caminhoInicial } from './SincronizaHash';
 import App from './App';
+import { iniciarSincronizacao } from './sincronizar';
 import '@fontsource/libre-baskerville/400.css';
 import '@fontsource/libre-baskerville/400-italic.css';
 import '@fontsource/libre-baskerville/700.css';
@@ -64,6 +65,8 @@ class Protecao extends React.Component<{ children: React.ReactNode }, { erro: st
     return this.props.children;
   }
 }
+
+if (!ARTEFATO) iniciarSincronizacao();
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

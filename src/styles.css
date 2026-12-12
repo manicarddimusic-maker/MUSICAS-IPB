@@ -1403,3 +1403,15 @@ body:has(.selecao-barra) .lista { padding-bottom: 96px; }
 .selecao-folhas-lista img { width: 38px; height: 50px; object-fit: cover; object-position: top; border-radius: 4px; background: #fff; flex: none; }
 .selecao-todas { min-height: 40px; border-radius: 10px; border: 1px solid rgba(201, 162, 39, 0.5); background: transparent; color: inherit; font-weight: 600; cursor: pointer; }
 .selecao-todas:disabled { opacity: 0.35; }
+
+/* ---------- sincronizar entre aparelhos ---------- */
+.sincronizar { margin: 14px auto 0; max-width: 560px; padding: 0 16px; }
+.sincronizar-topo { width: 100%; min-height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(201, 162, 39, 0.55); background: rgba(255, 255, 255, 0.06); color: inherit; font: inherit; font-weight: 600; cursor: pointer; text-align: left; }
+.sinc-estado { font-weight: 500; opacity: 0.8; }
+.sinc-estado.erro { color: #e9a36a; }
+.sincronizar-corpo { display: grid; gap: 10px; padding: 12px 4px 4px; }
+.sincronizar-corpo p { margin: 0; line-height: 1.4; }
+.sinc-codigo, .sinc-codigo-grande { font-family: 'Roboto Condensed', ui-monospace, monospace; letter-spacing: 0.12em; }
+.sinc-codigo { min-height: 52px; border-radius: 12px; border: 1px solid rgba(201, 162, 39, 0.55); background: rgba(255, 255, 255, 0.08); color: inherit; font-size: 1.25rem; text-align: center; }
+.sinc-codigo-grande { display: block; margin-top: 8px; font-size: 1.5rem; text-align: center; color: var(--dourado-claro, #e7c766); user-select: all; }
+.botao-offline.claro { background: transparent; border: 1px solid rgba(201, 162, 39, 0.55); color: inherit; }

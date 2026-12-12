@@ -54,8 +54,27 @@ async function tx<T>(loja: 'anot' | 'rasc', modo: IDBTransactionMode, fn: (s: ID
 export type Anot = { key: string; tracos: Traco[]; flat: Blob; em: number; src?: string };
 
 export const lerAnot = (key: string) => tx<Anot | undefined>('anot', 'readonly', (s) => s.get(key));
-export const gravarAnot = (a: Anot) => tx('anot', 'readwrite', (s) => s.put(a));
-export const apagarAnot = (key: string) => tx('anot', 'readwrite', (s) => s.delete(key));
+/** Avisa a sincronização entre aparelhos de que uma anotação mudou aqui. */
+const avisarMudanca = (key: string, apagou: boolean) => {
+  try {
+    window.dispatchEvent(new CustomEvent('hinario-anot', { detail: { key, apagou } }));
+  } catch {
+    /* sem window */
+  }
+};
+export const gravarAnot = async (a: Anot) => {
+  const r = await tx('anot', 'readwrite', (s) => s.put(a));
+  avisarMudanca(a.key, false);
+  return r;
+};
+export const apagarAnot = async (key: string) => {
+  const r = await tx('anot', 'readwrite', (s) => s.delete(key));
+  avisarMudanca(key, true);
+  return r;
+};
+/** Versões que não avisam a sincronização (usadas por ela mesma e para refazer a imagem achatada). */
+export const gravarAnotSilencioso = (a: Anot) => tx('anot', 'readwrite', (s) => s.put(a));
+export const apagarAnotSilencioso = (key: string) => tx('anot', 'readwrite', (s) => s.delete(key));
 export const todasAnot = () => tx<Anot[]>('anot', 'readonly', (s) => s.getAll());
 
 /**
@@ -69,7 +88,7 @@ export async function lerAnotDaFolha(p: { img: string; chave?: string }): Promis
   if ((a.src ?? a.key) === p.img) return a;
   try {
     const nova: Anot = { ...a, flat: await achatar({ src: p.img, tracos: [] }, a.tracos), src: p.img };
-    await gravarAnot(nova);
+    await gravarAnotSilencioso(nova);
     return nova;
   } catch {
     return a; // sem a imagem nova agora (ex.: sem internet): continua como estava e tenta de novo na próxima vez

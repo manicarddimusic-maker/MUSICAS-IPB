@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Catalogo, ordenarItens } from './catalogo';
 import { caminho, ARTEFATO } from './ambiente';
 import { folhasSalvas, limparMidiasAntigas, salvarTudo, urlsDeFolhas } from './offline';
+import SincronizarPainel from './SincronizarPainel';
 import { atualizarApp, existeVersaoNova, lerMensagemAtualizacao } from './atualizar';
 
 type PromptEvento = Event & { prompt: () => Promise<void> };
@@ -227,6 +228,8 @@ export default function Inicio({ catalogo }: { catalogo: Catalogo }) {
           {msgOffline && <p className="offline-aviso">{msgOffline}</p>}
         </section>
       )}
+
+      {!ARTEFATO && <SincronizarPainel />}
 
       <footer className="rodape">
         {instalacao && !instalado ? (
