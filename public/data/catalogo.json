@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-11-28",
+ "geradoEm": "2026-12-11",
  "secoes": [
   {
    "id": "hinos",
@@ -1194,6 +1194,13 @@
       {
        "img": "/midias/h266_6356_5ce8f987.jpg",
        "alt": "Hino 266 — Rude Cruz — página 2"
+      },
+      {
+       "img": "/midias/h266_mi_v1.png",
+       "alt": "Hino 266 — Rude Cruz — página 3 (em Mi)",
+       "tom": "E",
+       "nome": "em Mi",
+       "tomProprio": true
       }
      ],
      "num": 266

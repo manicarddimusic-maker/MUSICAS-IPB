@@ -669,7 +669,13 @@
    "titulo": "Rude Cruz",
    "paginas": [
     "/midias/h266_42b80812.jpg",
-    "/midias/h266_6356_5ce8f987.jpg"
+    "/midias/h266_6356_5ce8f987.jpg",
+    {
+     "img": "/midias/h266_mi_v1.png",
+     "nome": "em Mi",
+     "tomProprio": true,
+     "tom": "E"
+    }
    ]
   },
   {
