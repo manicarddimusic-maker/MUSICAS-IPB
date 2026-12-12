@@ -1369,3 +1369,26 @@ body { overscroll-behavior: none; touch-action: manipulation; }
 .pdf-musica-botoes { display: grid; gap: 8px; }
 .pdf-musica-botoes button { min-height: 48px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(201, 162, 39, 0.6); background: transparent; color: inherit; font-size: 1rem; font-weight: 600; cursor: pointer; }
 .pdf-musica-botoes button.principal { background: var(--dourado, #c9a227); color: #1d2a22; border-color: var(--dourado-claro); }
+
+/* ---------- escolher músicas para o PDF ---------- */
+.botao-escolher { margin-top: 8px; }
+.botao-escolher.ativo { background: var(--oliva); color: var(--papel); }
+.escolher-lote { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.escolher-lote button { min-height: 44px; padding: 0 10px; border-radius: 12px; border: 1px solid var(--oliva); background: transparent; color: var(--oliva); font-weight: 600; font-size: 0.85rem; cursor: pointer; }
+.linha-escolha { grid-template-columns: 34px minmax(64px, auto) 1fr auto; cursor: pointer; }
+.marca-escolha { width: 28px; height: 28px; border-radius: 9px; border: 2px solid var(--oliva); display: inline-flex; align-items: center; justify-content: center; font-weight: 800; color: var(--papel); background: transparent; font-size: 1rem; }
+.marca-escolha.on { background: var(--oliva); border-color: var(--oliva); }
+body:has(.selecao-barra) .lista { padding-bottom: 96px; }
+.selecao-barra { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(12px, env(safe-area-inset-bottom)); z-index: 60; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center; max-width: calc(100vw - 20px); padding: 8px 10px; border-radius: 18px; background: #1f2b22; color: #f3eee0; border: 1px solid rgba(201, 162, 39, 0.8); box-shadow: 0 14px 40px rgba(0, 0, 0, 0.45); }
+.selecao-contagem { font-weight: 700; padding: 0 6px; color: var(--dourado-claro); }
+.selecao-barra button { min-height: 44px; padding: 0 14px; border-radius: 13px; border: 1px solid rgba(201, 162, 39, 0.6); background: transparent; color: inherit; font-weight: 600; font-size: 0.92rem; cursor: pointer; }
+.selecao-barra button:disabled { opacity: 0.45; cursor: default; }
+.selecao-barra .selecao-gerar { background: var(--dourado, #c9a227); color: #1d2a22; border-color: var(--dourado-claro); }
+.pdf-selecao { max-height: calc(100dvh - 24px); overflow: auto; }
+.selecao-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; max-height: 38vh; overflow: auto; }
+.selecao-lista li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 8px 6px 12px; border-radius: 12px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(201, 162, 39, 0.3); }
+.selecao-nome { display: grid; font-size: 0.92rem; line-height: 1.25; }
+.selecao-nome small { opacity: 0.7; font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.selecao-acoes { display: flex; gap: 4px; flex: none; }
+.selecao-acoes button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid rgba(201, 162, 39, 0.45); background: transparent; color: inherit; font-size: 1rem; cursor: pointer; }
+.selecao-acoes button:disabled { opacity: 0.3; }

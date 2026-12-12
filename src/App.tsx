@@ -10,6 +10,9 @@ import Inicio, { CAPAS } from './Inicio';
 import Rascunhos from './Rascunhos';
 import { BotaoVoltar, MenuIr } from './Navegar';
 import { LeitorPdf } from './LeitorPdf';
+import PdfSelecao from './PdfSelecao';
+import SelecaoBarra from './SelecaoBarra';
+import { alternarMusica, definirModoEscolha, desmarcarVarias, estaMarcada, marcarVarias, useSelecao } from './selecao';
 
 function ehLista(caminho: string): boolean {
   const p = caminho.split('/').filter(Boolean);
@@ -38,6 +41,7 @@ export default function App() {
   const [catalogo, setCatalogo] = useState<Catalogo | null>(null);
   const [erro, setErro] = useState<string | null>(null);
   const location = useLocation();
+  const { painel: painelAberto } = useSelecao();
 
   useEffect(() => {
     carregarCatalogo()
@@ -70,6 +74,7 @@ export default function App() {
   }
 
   return (
+    <>
     <Routes>
       <Route path="/" element={<Inicio catalogo={catalogo} />} />
       <Route path="/hinario" element={<HubHinos catalogo={catalogo} />} />
@@ -81,6 +86,9 @@ export default function App() {
       <Route path="/:secaoId/:itemId" element={<LeitorPage catalogo={catalogo} />} />
       <Route path="*" element={<NaoEncontrado />} />
     </Routes>
+    <SelecaoBarra />
+    {painelAberto && <PdfSelecao catalogo={catalogo} />}
+    </>
   );
 }
 
@@ -227,6 +235,7 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
   // busca por trecho da letra: só com 2 ou mais palavras, na sequência certa
   const buscaPorLetra = !/^\d+$/.test(frase) && frase.split(' ').length >= 2 && frase.length >= 7;
   const letras = useLetras(buscaPorLetra);
+  const { lista: escolhidas, modo: modoEscolha } = useSelecao();
   const trechos = new Map<string, string>();
   // 0 = bate no título/número · 1 = escrita parecida · 2 = só aparece na letra
   const grau = new Map<string, number>();
@@ -319,6 +328,15 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
             </div>
           )}
           {erroPdf && <p className="pdf-erro">{erroPdf}</p>}
+          <button className={`botao-pdf botao-escolher${modoEscolha ? ' ativo' : ''}`} onClick={() => definirModoEscolha(!modoEscolha)}>
+            {modoEscolha ? '✓ Concluir a escolha' : '☐ Escolher músicas para o PDF'}
+          </button>
+          {modoEscolha && (
+            <div className="escolher-lote">
+              <button onClick={() => marcarVarias(secao.id, filtrados.map((i) => i.id))}>Marcar todas desta lista ({filtrados.length})</button>
+              <button onClick={() => desmarcarVarias(secao.id, filtrados.map((i) => i.id))}>Desmarcar desta lista</button>
+            </div>
+          )}
         </div>
       )}
 
@@ -379,14 +397,24 @@ function SecaoPage({ catalogo }: { catalogo: Catalogo }) {
             <li key={item.id}>
               <Link
                 to={`/${secao.id}/${item.id}`}
-                className="linha"
+                className={`linha${modoEscolha ? ' linha-escolha' : ''}`}
                 data-item-id={item.id}
-                onPointerDown={() => precarregar(item.paginas[0]?.img)}
-                onClick={() => {
+                onPointerDown={() => !modoEscolha && precarregar(item.paginas[0]?.img)}
+                onClick={(e) => {
+                  if (modoEscolha) {
+                    e.preventDefault();
+                    alternarMusica(secao.id, item.id);
+                    return;
+                  }
                   const k = chaveLista(local.pathname);
                   gravarJson(k, { ...(lerJson<object>(k) ?? {}), y: window.scrollY, id: item.id, vistoId: item.id, busca });
                 }}
               >
+                {modoEscolha && (
+                  <span className={`marca-escolha${estaMarcada(escolhidas, secao.id, item.id) ? ' on' : ''}`} role="checkbox" aria-checked={estaMarcada(escolhidas, secao.id, item.id)} aria-label={`Escolher ${item.titulo}`}>
+                    {estaMarcada(escolhidas, secao.id, item.id) ? '✓' : ''}
+                  </span>
+                )}
                 <span className="numero">{rotuloItem(secao, item) === item.titulo ? '♪' : rotuloItem(secao, item)}</span>
                 <span className="titulo-item">
                   {item.titulo}

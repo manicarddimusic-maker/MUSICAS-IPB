@@ -203,6 +203,43 @@ export async function gerarPdfMusica(
   return doc.output('blob');
 }
 
+/** PDF com as músicas escolhidas (de qualquer card, na ordem da escolha): capa opcional e todas as folhas de cada uma. */
+export async function gerarPdfSelecao(
+  entradas: { secao: Secao; item: Item; folhas: FolhaParaPdf[] }[],
+  opcoes: { capa: boolean },
+  aoProgredir?: (feitos: number, total: number) => void,
+): Promise<Blob> {
+  const { jsPDF } = await import('jspdf');
+  const doc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4', compress: true });
+  if (opcoes.capa) capa(doc, { titulo: 'Seleção', subtitulo: 'Músicas escolhidas' } as Secao, entradas.length);
+  const misturado = new Set(entradas.map((e) => e.secao.id)).size > 1;
+  const total = entradas.reduce((n, e) => n + e.folhas.length, 0);
+  let feitos = 0;
+  aoProgredir?.(0, total);
+  for (const { secao, item, folhas } of entradas) {
+    const base = (misturado ? `${secao.titulo} · ` : '') + legendaDoItem(secao, item);
+    for (const f of folhas) {
+      let img: ImagemPdf | null = null;
+      try {
+        img = await folhaParaPdf(f);
+      } catch {
+        img = null;
+      }
+      paginaDaFolha(doc, img, base + (f.pagina.nome ? ` (${f.pagina.nome})` : '') + (f.tom ? ` · Tom: ${f.tom}` : ''));
+      feitos += 1;
+      aoProgredir?.(feitos, total);
+      await new Promise((r) => setTimeout(r, 0));
+    }
+  }
+  if (!opcoes.capa) doc.deletePage(1); // a página em branco que o jsPDF cria ao começar
+  return doc.output('blob');
+}
+
+/** "Hinário - Seleção (5 músicas).pdf" */
+export function nomeArquivoPdfSelecao(n: number): string {
+  return `Hinário - Seleção (${n} ${n === 1 ? 'música' : 'músicas'}).pdf`;
+}
+
 /** "Novo Cântico - 9 - Aleluia ao Deus Trino.pdf" */
 export function nomeArquivoPdfMusica(secao: Secao, item: Item): string {
   const rotulo = rotuloItem(secao, item);
