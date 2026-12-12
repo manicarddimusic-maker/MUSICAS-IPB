@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-11",
+ "geradoEm": "2026-12-12",
  "secoes": [
   {
    "id": "hinos",
@@ -1144,6 +1144,18 @@
       }
      ],
      "num": 222
+    },
+    {
+     "id": "hino-231",
+     "titulo": "O Primeiro Natal",
+     "paginas": [
+      {
+       "img": "/midias/h231_cifraclub_v1.png",
+       "alt": "Hino 231 — O Primeiro Natal — página 1",
+       "tom": "A"
+      }
+     ],
+     "num": 231
     },
     {
      "id": "hino-239",
@@ -8874,6 +8886,13 @@
       {
        "img": "/midias/nc/nc-231-1-v2.png",
        "alt": "Hino 231 (Novo Cântico) — O Primeiro Natal — página 1"
+      },
+      {
+       "img": "/midias/h231_cifraclub_v1.png",
+       "alt": "Hino 231 (Novo Cântico) — O Primeiro Natal — página 2 (cifra em A)",
+       "tom": "A",
+       "nome": "cifra em A",
+       "tomProprio": true
       }
      ],
      "num": 231
@@ -14783,6 +14802,18 @@
       }
      ],
      "livro": "Romanos"
+    },
+    {
+     "id": "palavra-genesis-projeto-sola",
+     "titulo": "Gênesis (Projeto Sola)",
+     "paginas": [
+      {
+       "img": "/midias/genesis_cifraclub_v1.png",
+       "alt": "Gênesis (Projeto Sola) — página 1",
+       "tom": "D"
+      }
+     ],
+     "livro": "Lucas"
     }
    ]
   },
@@ -22108,6 +22139,31 @@
        "alt": "Vinho e Pão (cânticos antigos) — página 3 (Pasta de Louvor 2025)",
        "nome": "Pasta de Louvor 2025",
        "tomProprio": true
+      }
+     ]
+    },
+    {
+     "id": "lavras-o-primeiro-natal",
+     "titulo": "O Primeiro Natal",
+     "paginas": [
+      {
+       "img": "/midias/h231_cifraclub_v1.png",
+       "alt": "O Primeiro Natal — página 1",
+       "tom": "A"
+      }
+     ],
+     "outrosTitulos": [
+      "Hino 231"
+     ]
+    },
+    {
+     "id": "lavras-genesis-projeto-sola",
+     "titulo": "Gênesis (Projeto Sola)",
+     "paginas": [
+      {
+       "img": "/midias/genesis_cifraclub_v1.png",
+       "alt": "Gênesis (Projeto Sola) — página 1",
+       "tom": "D"
       }
      ]
     }

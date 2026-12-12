@@ -647,6 +647,16 @@
    ]
   },
   {
+   "num": 231,
+   "titulo": "O Primeiro Natal",
+   "paginas": [
+    {
+     "img": "/midias/h231_cifraclub_v1.png",
+     "tom": "A"
+    }
+   ]
+  },
+  {
    "num": 239,
    "titulo": "Nasce Jesus",
    "paginas": [
@@ -7532,6 +7542,27 @@
      "tomProprio": true
     }
    ]
+  },
+  {
+   "titulo": "O Primeiro Natal",
+   "outrosTitulos": [
+    "Hino 231"
+   ],
+   "paginas": [
+    {
+     "img": "/midias/h231_cifraclub_v1.png",
+     "tom": "A"
+    }
+   ]
+  },
+  {
+   "titulo": "Gênesis (Projeto Sola)",
+   "paginas": [
+    {
+     "img": "/midias/genesis_cifraclub_v1.png",
+     "tom": "D"
+    }
+   ]
   }
  ],
  "palavra": [
@@ -7591,6 +7622,16 @@
     }
    ],
    "livro": "Romanos"
+  },
+  {
+   "titulo": "Gênesis (Projeto Sola)",
+   "livro": "Lucas",
+   "paginas": [
+    {
+     "img": "/midias/genesis_cifraclub_v1.png",
+     "tom": "D"
+    }
+   ]
   }
  ],
  "caderninho": [
@@ -14877,7 +14918,13 @@
    "num": 231,
    "titulo": "O Primeiro Natal",
    "paginas": [
-    "/midias/nc/nc-231-1-v2.png"
+    "/midias/nc/nc-231-1-v2.png",
+    {
+     "img": "/midias/h231_cifraclub_v1.png",
+     "nome": "cifra em A",
+     "tomProprio": true,
+     "tom": "A"
+    }
    ]
   },
   {
