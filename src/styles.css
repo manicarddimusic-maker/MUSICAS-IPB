@@ -1392,3 +1392,14 @@ body:has(.selecao-barra) .lista { padding-bottom: 96px; }
 .selecao-acoes { display: flex; gap: 4px; flex: none; }
 .selecao-acoes button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid rgba(201, 162, 39, 0.45); background: transparent; color: inherit; font-size: 1rem; cursor: pointer; }
 .selecao-acoes button:disabled { opacity: 0.3; }
+
+.selecao-lista li { flex-wrap: wrap; }
+.selecao-nome { flex: 1 1 0; min-width: 0; }
+.selecao-folhas { flex: 1 1 100%; order: 3; text-align: left; min-height: 40px; padding: 0 12px; border-radius: 10px; border: 1px dashed rgba(201, 162, 39, 0.6); background: transparent; color: var(--dourado-claro, #e7c766); font-weight: 600; font-size: 0.88rem; cursor: pointer; }
+.selecao-folhas-lista { flex: 1 1 100%; order: 4; display: grid; gap: 6px; padding-top: 2px; }
+.selecao-folhas-lista label { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 4px 10px; border-radius: 10px; border: 1px solid rgba(201, 162, 39, 0.3); cursor: pointer; opacity: 0.6; }
+.selecao-folhas-lista label.on { opacity: 1; background: rgba(201, 162, 39, 0.12); border-color: rgba(201, 162, 39, 0.7); }
+.selecao-folhas-lista input { width: 22px; height: 22px; accent-color: #c9a227; flex: none; }
+.selecao-folhas-lista img { width: 38px; height: 50px; object-fit: cover; object-position: top; border-radius: 4px; background: #fff; flex: none; }
+.selecao-todas { min-height: 40px; border-radius: 10px; border: 1px solid rgba(201, 162, 39, 0.5); background: transparent; color: inherit; font-weight: 600; cursor: pointer; }
+.selecao-todas:disabled { opacity: 0.35; }

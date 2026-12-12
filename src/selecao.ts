@@ -1,7 +1,8 @@
 import { useSyncExternalStore } from 'react';
 
 /** Músicas escolhidas para o PDF — pode misturar cards (seções) diferentes e fica guardada no aparelho. */
-export type Escolha = { secao: string; item: string };
+/** `so`: só estas folhas (endereços das imagens) entram no PDF; sem `so` = todas as folhas da música. */
+export type Escolha = { secao: string; item: string; so?: string[] };
 
 type Estado = { lista: Escolha[]; modo: boolean; painel: boolean };
 
@@ -10,7 +11,7 @@ const CHAVE = 'hinario-selecao-pdf';
 function ler(): Escolha[] {
   try {
     const v = JSON.parse(localStorage.getItem(CHAVE) || '[]');
-    return Array.isArray(v) ? v.filter((e) => e && typeof e.secao === 'string' && typeof e.item === 'string') : [];
+    return Array.isArray(v) ? v.filter((e) => e && typeof e.secao === 'string' && typeof e.item === 'string' && (e.so === undefined || (Array.isArray(e.so) && e.so.length > 0))) : [];
   } catch {
     return [];
   }
@@ -69,3 +70,8 @@ export function moverNaSelecao(indice: number, delta: -1 | 1) {
 export const limparSelecao = () => mudar({ lista: [] });
 export const definirModoEscolha = (modo: boolean) => mudar({ modo });
 export const abrirPainelSelecao = (painel: boolean) => mudar({ painel });
+
+/** Escolhe quais folhas da música entram no PDF (undefined = todas). */
+export function definirFolhasEscolhidas(indice: number, so: string[] | undefined) {
+  mudar({ lista: estado.lista.map((e, i) => (i === indice ? { secao: e.secao, item: e.item, ...(so ? { so } : {}) } : e)) });
+}

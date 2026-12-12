@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Catalogo, Item, Secao, rotuloItem } from './catalogo';
 import { baixarBlob, gerarPdfSelecao, nomeArquivoPdfSelecao } from './exportarPdf';
-import { folhasDaMusica, resumoDaMusica } from './pdfSelecao';
-import { abrirPainelSelecao, limparSelecao, moverNaSelecao, removerDaSelecao, useSelecao } from './selecao';
+import { folhasDaMusica, folhasNaOrdem, resumoDaMusica } from './pdfSelecao';
+import { abrirPainelSelecao, definirFolhasEscolhidas, limparSelecao, moverNaSelecao, removerDaSelecao, useSelecao } from './selecao';
 
 type Estado = { fase: 'escolhendo' } | { fase: 'gerando'; feitos: number; total: number } | { fase: 'pronto'; blob: Blob; nome: string } | { fase: 'erro'; msg: string };
 
@@ -17,9 +17,9 @@ export default function PdfSelecao({ catalogo }: { catalogo: Catalogo }) {
         .map((e, indice) => {
           const secao = catalogo.secoes.find((s) => s.id === e.secao);
           const item = secao?.itens.find((i) => i.id === e.item);
-          return secao && item ? { secao, item, indice } : null;
+          return secao && item ? { secao, item, indice, so: e.so } : null;
         })
-        .filter((m): m is { secao: Secao; item: Item; indice: number } => !!m),
+        .filter((m): m is { secao: Secao; item: Item; indice: number; so: string[] | undefined } => !!m),
     [lista, catalogo],
   );
   const [comTom, setComTom] = useState(true);
@@ -27,6 +27,7 @@ export default function PdfSelecao({ catalogo }: { catalogo: Catalogo }) {
   const [comCapa, setComCapa] = useState(false);
   const [estado, setEstado] = useState<Estado>({ fase: 'escolhendo' });
   const [msg, setMsg] = useState<string | null>(null);
+  const [abertas, setAbertas] = useState<Set<number>>(new Set());
   const [resumo, setResumo] = useState<{ tom: number; notas: number }>({ tom: 0, notas: 0 });
 
   // quantas músicas escolhidas estão em outro tom / têm anotações (para as opções só aparecerem quando servem)
@@ -56,10 +57,13 @@ export default function PdfSelecao({ catalogo }: { catalogo: Catalogo }) {
   async function gerar() {
     if (!musicas.length) return;
     setMsg(null);
-    setEstado({ fase: 'gerando', feitos: 0, total: musicas.reduce((n, m) => n + m.item.paginas.length, 0) });
+    setEstado({ fase: 'gerando', feitos: 0, total: musicas.reduce((n, m) => n + (m.so ? m.so.length : m.item.paginas.length), 0) });
     try {
       const entradas = [];
-      for (const m of musicas) entradas.push({ secao: m.secao, item: m.item, folhas: await folhasDaMusica(m.secao, m.item, { tom: comTom, notas: comNotas }) });
+      for (const m of musicas) {
+        const todas = await folhasDaMusica(m.secao, m.item, { tom: comTom, notas: comNotas });
+        entradas.push({ secao: m.secao, item: m.item, folhas: m.so ? todas.filter((f) => m.so!.includes(f.pagina.img)) : todas });
+      }
       const blob = await gerarPdfSelecao(entradas, { capa: comCapa }, (feitos, total) => setEstado({ fase: 'gerando', feitos, total }));
       setEstado({ fase: 'pronto', blob, nome: nomeArquivoPdfSelecao(musicas.length) });
     } catch (e) {
@@ -110,6 +114,11 @@ export default function PdfSelecao({ catalogo }: { catalogo: Catalogo }) {
                   {rotuloItem(m.secao, m.item) !== m.item.titulo ? `${rotuloItem(m.secao, m.item)} · ` : ''}
                   {m.item.titulo}
                 </span>
+                {m.item.paginas.length > 1 && (
+                  <button className="selecao-folhas" onClick={() => setAbertas((a) => { const n = new Set(a); n.has(m.indice) ? n.delete(m.indice) : n.add(m.indice); return n; })} disabled={ocupado} aria-expanded={abertas.has(m.indice)}>
+                    {m.so && m.so.length < m.item.paginas.length ? `${m.so.length} de ${m.item.paginas.length} folhas` : `Todas as ${m.item.paginas.length} folhas`} {abertas.has(m.indice) ? '▴' : '▾'}
+                  </button>
+                )}
                 <span className="selecao-acoes">
                   <button onClick={() => moverNaSelecao(m.indice, -1)} disabled={ocupado || k === 0} aria-label="Subir na ordem">
                     ↑
@@ -121,6 +130,33 @@ export default function PdfSelecao({ catalogo }: { catalogo: Catalogo }) {
                     ✕
                   </button>
                 </span>
+                {m.item.paginas.length > 1 && abertas.has(m.indice) && (
+                  <div className="selecao-folhas-lista" role="group" aria-label="Folhas desta música">
+                    {folhasNaOrdem(m.secao.id, m.item).map((pg, n) => {
+                      const marcada = !m.so || m.so.includes(pg.img);
+                      const todas = folhasNaOrdem(m.secao.id, m.item).map((x) => x.img);
+                      const atuais = m.so ?? todas;
+                      return (
+                        <label key={pg.img + n} className={marcada ? 'on' : undefined}>
+                          <input
+                            type="checkbox"
+                            checked={marcada}
+                            disabled={ocupado || (marcada && atuais.length === 1)}
+                            onChange={() => {
+                              const novo = marcada ? atuais.filter((u) => u !== pg.img) : todas.filter((u) => u === pg.img || atuais.includes(u));
+                              definirFolhasEscolhidas(m.indice, novo.length === todas.length ? undefined : novo);
+                            }}
+                          />
+                          <img src={pg.img} alt="" loading="lazy" />
+                          <span>{pg.nome ? pg.nome : `Folha ${n + 1}`}</span>
+                        </label>
+                      );
+                    })}
+                    <button className="selecao-todas" onClick={() => definirFolhasEscolhidas(m.indice, undefined)} disabled={ocupado || !m.so}>
+                      Marcar todas
+                    </button>
+                  </div>
+                )}
               </li>
             ))}
           </ol>
