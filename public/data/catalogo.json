@@ -14828,16 +14828,9 @@
      "titulo": "Jesus é o Centro (part. Júlia Vitória)",
      "paginas": [
       {
-       "img": "/midias/lavras2/jesuscentro-1.jpg",
-       "alt": "Jesus é o Centro (part. Júlia Vitória) — página 1"
-      },
-      {
-       "img": "/midias/lavras2/jesuscentro-2.jpg",
-       "alt": "Jesus é o Centro (part. Júlia Vitória) — página 2"
-      },
-      {
-       "img": "/midias/lavras2/jesuscentro-3.jpg",
-       "alt": "Jesus é o Centro (part. Júlia Vitória) — página 3"
+       "img": "/midias/lavras2/jesuscentro-2col-v1.jpg",
+       "alt": "Jesus é o Centro (part. Júlia Vitória) — página 1",
+       "chave": "/midias/lavras2/jesuscentro-1.jpg"
       }
      ]
     },
