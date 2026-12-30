@@ -22155,6 +22155,30 @@
        "tom": "D"
       }
      ]
+    },
+    {
+     "id": "lavras-mil-motivos-para-agradecer",
+     "titulo": "Mil Motivos Para Agradecer",
+     "paginas": [
+      {
+       "img": "/midias/lavras2/milmotivos-D-v1.png",
+       "alt": "Mil Motivos Para Agradecer — página 1 (em D)",
+       "tom": "D",
+       "nome": "em D",
+       "tomProprio": true
+      },
+      {
+       "img": "/midias/lavras2/milmotivos-E-v1.png",
+       "alt": "Mil Motivos Para Agradecer — página 2 (em E)",
+       "tom": "E",
+       "nome": "em E",
+       "tomProprio": true
+      }
+     ],
+     "outrosTitulos": [
+      "Rachel Novaes",
+      "Graças dou Jesus"
+     ]
     }
    ],
    "arquivos": [
